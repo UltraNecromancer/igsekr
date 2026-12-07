@@ -1,0 +1,108 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 环境变量
+.env
+
+# 数据文件
+data/cache/
+data/calendar/
+data/logs/
+data/reports/
+data/db/
+data/strategy/
+data/*.json
+data/*.db
+data/*.xlsx
+!data/.gitkeep
+
+# 日志
+logs/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 虚拟环境
+venv/
+.venv/
+
+# 一次性脚本（个人调试/修复，不随项目分发）
+scripts/oneoff/
+
+# 个人笔记/记忆
+memory/
+
+# Claude Code 配置
+.claude/
+
+# 本地定时任务配置（含个人路径，需本地生成）
+config/schedules/
+
+# 报告输出（默认输出目录）
+output/
+
+# 过程文档 / 测试数据（内部，不随项目分发）
+docs/
+tests/
+
+# 个人化 / 暂时用不到的旁支功能（保留在本地，不进公开仓库）
+xueqiu/
+crawler/
+tools/
+web/
+stock/
+agents/content/
+agents/notification/
+core/db/
+scripts/run_daily_stock.sh
+scripts/run_weekly_strategy.sh
+scripts/fix_missing_stocks.py
+
+# 运维/支撑类模块（告警、健康检查、早报、推送模板、配置监听等，与核心选股无关）
+core/alert.py
+core/config_watcher.py
+core/data_source.py
+core/health.py
+core/hot_post_enhancer.py
+core/interaction.py
+core/morning_brief.py
+core/push_template.py
+core/report_exporter.py
+
+# 示例 / 遗留入口 / 工具
+agents/example_usage.py
+run_daily_selection.py
+run_simple_now.py
+run_daily_selection_once.py
+utils/
+scripts/batch_elliott_analysis.py
+
+# 回测框架 / 指数波浪预测（独立功能，非每日选股）
+chanlun/backtest.py
+elliott/backtest.py
+core/backtest.py
+
+# 指数波浪预测 + 微信推送（独立定时任务）
+elliott/daily_update.py
+elliott/charts.py
+scripts/run_elliott_update.sh
+core/wechat.py
+
+# 死代码（ChanTheoryAgent 从未实例化）
+agents/analysis/chan_agent.py
